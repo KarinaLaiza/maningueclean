@@ -4,130 +4,187 @@
 
 @section('content')
 
-<!-- Sobre Nós -->
+<!-- Sobre NÃ³s -->
 <section id="sobre">
-    <h2>Sobre Nós</h2>
+    <h1>Sobre NÃ³s</h1>
     <p>
-        Somos uma lavandaria moçambicana criada para facilitar a vida de quem precisa de roupas sempre limpas, cheirosas e prontas para usar — sem perder tempo, sem complicações e sem pagar caro. Nascemos com o propósito de oferecer um serviço rápido, prático e eficiente, com foco em qualidade e atendimento profissional. Aqui, cada peça é tratada com cuidado, desde o recebimento até a entrega. Trabalhamos com detergente OMO, amaciante Comfort e equipamentos adequados para garantir resultados impecáveis, respeitando todos os tipos de tecido.
-        Atendemos desde clientes individuais até empresas que precisam terceirizar a lavagem de uniformes, roupas de cama ou peças delicadas. Mais do que lavar roupas, lavamos preocupações. Oferecemos preços acessíveis, pacotes completos, descontos para clientes frequentes e a opção de serviço por quilo — tudo pensado para simplificar o dia a dia e garantir uma experiência de confiança e comodidade.
+        Somos uma </strong>lavandaria moÃ§ambicana</strong> criada para facilitar a vida de quem precisa de roupas sempre limpas, cheirosas e prontas para usar â€” sem perder tempo, sem complicaÃ§Ãµes e sem pagar caro. Nascemos com o propÃ³sito de oferecer um serviÃ§o rÃ¡pido, prÃ¡tico e eficiente, com foco em qualidade e atendimento profissional. Aqui, cada peÃ§a Ã© tratada com cuidado, desde o recebimento atÃ© a entrega. Trabalhamos com detergente OMO, amaciante Comfort e equipamentos adequados para garantir resultados impecÃ¡veis, respeitando todos os tipos de tecido.
+        Atendemos desde clientes individuais atÃ© empresas que precisam terceirizar a lavagem de uniformes, roupas de cama ou peÃ§as delicadas. Mais do que lavar roupas, lavamos preocupaÃ§Ãµes. Oferecemos preÃ§os acessÃ­veis, pacotes completos, descontos para clientes frequentes e a opÃ§Ã£o de serviÃ§o por quilo â€” tudo pensado para simplificar o dia a dia e garantir uma experiÃªncia de confianÃ§a e comodidade.
     </p>
 </section>
 
-<!-- Serviços -->
+<!-- Serviï¿½os -->
 <section id="servicos">
-    <h2>Serviços</h2>
+    <h1>ServiÃ§os</h1>
 
-    <div class="service-card">
-        <h3>1. Lavagem de Roupas Comuns</h3>
-        <p>Lavagem de camisetas, calças, vestidos, camisas e roupas íntimas.</p>
-        <p>Preço: Lavagem e secagem: 100 MZN/kg | Somente lavagem: 70 MZN/kg</p>
-    </div>
+    <div class="service-grid">
+        <!-- 1. Lavagem de Roupas Comuns -->
+        <div class="service-card">
+            <div class="service-content">
+                <div class="service-img">
+                    <img src="{{ asset('imagens/lavagem_comum.jpg') }}" alt="Lavagem Comum">
+                </div>
+                <div class="service-text">
+                    <h3>Lavagem de Roupas Comuns</h3>
+                    <p>Lavagem de camisetas, calÃ§as, vestidos, camisas e roupas intimas.</p>
+                    <p><strong>PreÃ§o:</strong> Lavagem e secagem: 150 MZN/kg | Somente lavagem: 100 MZN/kg</p>
+                    <a href="#orcamento" class="btn">Solicitar OrÃ§amento</a>
+                </div>
+            </div>
+        </div>
 
-    <div class="service-card">
-        <h3>2. Lavagem de Roupas Delicadas</h3>
-        <p>Roupas que exigem cuidados especiais, como seda, linho e roupas de bebê.</p>
-        <p>Preço: Lavagem e secagem: 150 MZN/kg | Somente lavagem: 120 MZN/kg</p>
-    </div>
+          
+        <!-- 2. Lavagem de Roupas Delicadas -->
+        <div class="service-card">
+            <div class="service-content">
+                <div class="service-img">
+                    <img src="{{ asset('imagens/lavagem_delicada.jpg') }}" alt="Lavagem Delicada">
+                </div>
+                <div class="service-text">
+                    <h3>Lavagem de Roupas Delicadas</h3>
+                    <p>Roupas que exigem cuidados especiais, como seda, linho e roupas de bebÃ©.</p>
+                    <p><strong>PreÃ§o:</strong> Lavagem e secagem: 190 MZN/kg | Somente lavagem: 120 MZN/kg</p>
+                    <a href="#orcamento" class="btn">Solicitar OrÃ§amento</a>
+                </div>
+            </div>
+        </div
 
-    <div class="service-card">
-        <h3>3. Lavagem de Roupas Pesadas</h3>
-        <p>Jeans, casacos, cobertores, colchas, edredons e cortinas.</p>
-        <p>Preços: Cobertores e colchas: 300 MZN/peça | Cortinas: 250 MZN/par | Edredons: 400 MZN/peça</p>
-    </div>
+        <!-- 3. Lavagem de Roupas Pesadas -->
+        <div class="service-card">
+            <div class="service-content">
+                <div class="service-img">
+                    <img src="{{ asset('imagens/lavagem_pesada.webp') }}" alt="Lavagem Pesada">
+                </div>
+                <div class="service-text">
+                    <h3>Lavagem de Roupas Pesadas</h3>
+                    <p>Jeans, casacos, cobertores, colchas, edredons e cortinas.</p>
+                    <p><strong>PreÃ§os:</strong> Cobertores e colchas: 300 MZN/peÃ§a | Cortinas: 250 MZN/par | Edredons: 400 MZN/peÃ§a</p>
+                    <a href="#orcamento" class="btn">Solicitar OrÃ§amento</a>
+                </div>
+            </div>
+        </div>
 
-    <div class="service-card">
-        <h3>4. Engomagem (Passagem de Roupas)</h3>
-        <p>Roupas sociais e uniformes impecáveis.</p>
-        <p>Preços: Camisas/blusas: 50 MZN | Calças/saia: 60 MZN | Vestidos: 70 MZN | Roupas infantis: 30 MZN</p>
-    </div>
+        <!-- 4. Engomagem -->
+        <div class="service-card">
+            <div class="service-content">
+                <div class="service-img">
+                    <img src="{{ asset('imagens/engomagem.webp') }}" alt="Engomagem">
+                </div>
+                <div class="service-text">
+                    <h3>Engomagem (Passagem de Roupas)</h3>
+                    <p>Roupas sociais e uniformes impecÃ¡veis.</p>
+                    <p><strong>PreÃ§os:</strong> Camisas/blusas: 50 MZN | CalÃ§as/saia: 60 MZN | Vestidos: 70 MZN | Roupas infantis: 30 MZN</p>
+                    <a href="#orcamento" class="btn">Solicitar OrÃ§amento</a>
+                </div>
+            </div>
+        </div>
 
-    <div class="service-card">
-        <h3>5. Lavagem de Roupas de Cama, Mesa e Banho</h3>
-        <p>Lençóis, fronhas, toalhas de mesa, toalhas de banho, panos de cozinha.</p>
-        <p>Preços: Lençóis: 150 MZN/conjunto | Fronhas: 50 MZN/par | Toalhas mesa: 100 MZN/peça | Toalhas banho: 70 MZN/peça | Panos cozinha: 30 MZN/peça</p>
-    </div>
+        <!-- 5. Lavagem de Roupas de Cama, Mesa e Banho -->
+        <div class="service-card">
+            <div class="service-content">
+                <div class="service-img">
+                    <img src="{{ asset('imagens/cama_banho.webp') }}" alt="Roupas de Cama e Banho">
+                </div>
+                <div class="service-text">
+                    <h3>Lavagem de Roupas de Cama, Mesa e Banho</h3>
+                    <p>LenÃ§Ãµis, fronhas, toalhas de mesa, toalhas de banho, panos de cozinha.</p>
+                    <p><strong>PreÃ§os:</strong> LenÃ§Ãµis: 150 MZN/conjunto | Fronhas: 50 MZN/par | Toalhas mesa: 100 MZN/peÃ§a | Toalhas banho: 70 MZN/peÃ§a | Panos cozinha: 30 MZN/peÃ§a</p>
+                    <a href="#orcamento" class="btn">Solicitar OrÃ§amento</a>
+                </div>
+            </div>
+        </div>
 
-    <div class="service-card">
-        <h3>6. Lavagem e Engomagem de Uniformes</h3>
-        <p>Para empresas e escolas.</p>
-        <p>Preços: Uniformes de trabalho: 120 MZN/conjunto | Uniformes escolares: 80 MZN/conjunto</p>
-    </div>
+        <!-- 6. Lavagem e Engomagem de Uniformes -->
+        <div class="service-card">
+            <div class="service-content">
+                <div class="service-img">
+                    <img src="{{ asset('imagens/uniformes.jpeg') }}" alt="Uniformes">
+                </div>
+                <div class="service-text">
+                    <h3>Lavagem e Engomagem de Uniformes</h3>
+                    <p>Para empresas e escolas.</p>
+                    <p><strong>PreÃ§os:</strong> Uniformes de trabalho: 120 MZN/conjunto | Uniformes escolares: 80 MZN/conjunto</p>
+                    <a href="#orcamento" class="btn">Solicitar OrÃ§amento</a>
+                </div>
+            </div>
+        </div>
 
-    <div class="service-card">
-        <h3>7. Lavagem a Seco</h3>
-        <p>Roupas que não podem ser lavadas com água, como ternos e roupas de festa.</p>
-        <p>Preços: Ternos/blazers: 350 MZN/peça | Vestidos festa: 400 MZN/peça | Casacos lã: 300 MZN/peça</p>
-    </div>
+    <h2>Pacotes e PromoÃ§Ãµes</h2>
+    <div class="service-grid">
+        <div class="service-card">
+            <div class="service-content">
+                <div class="service-img">
+                    <img src="{{ asset('imagens/pacotes.png') }}" alt="Pacotes e PromoÃ§Ãµes">
+                </div>
+                <div class="service-text">
+                    <h3>Pacotes e PromoÃ§Ãµes</h3>
+                    <p><strong>Pacote Semanal:</strong> atÃ© 10 kg por semana - 800 MZN</p>
+                    <p><strong>Pacote Mensal:</strong> atÃ© 40 kg por mÃªs - 3.000 MZN</p>
+                    <p><strong>Descontos de Fidelidade:</strong> 5% apÃ³s o terceiro serviÃ§o, 10% apÃ³s o quinto serviÃ§o</p>
+                </div>
+            </div>
+        </div>
 
-    <div class="service-card">
-        <h3>8. Lavagem de Artigos Especiais</h3>
-        <p>Tapetes, almofadas, pelúcias e sacos de dormir.</p>
-        <p>Preços: Tapetes pequenos: 200 MZN | Tapetes grandes: 500 MZN | Almofadas: 50 MZN | Pelúcias: 70 MZN | Sacos dormir: 250 MZN</p>
-    </div>
-
-    <div class="service-card">
-        <h3>9. Pequenos Reparos em Roupas</h3>
-        <p>Costura de pequenos defeitos, botões, zíperes e bainhas.</p>
-        <p>Preços: Botões: 30 MZN | Troca de zíper: 100 MZN | Ajuste de bainha: 50 MZN</p>
-    </div>
-
-    <div class="service-card">
-        <h3>10. Coleta e Entrega em Domicílio</h3>
-        <p>Serviço de coleta e entrega na residência ou escritório do cliente.</p>
-        <p>Preços: Dentro da cidade: 200 MZN | Fora do centro urbano: 300 MZN</p>
-    </div>
-
-    <h3>Pacotes e Promoções</h3>
-    <div class="service-card">
-        <p>Pacote Semanal: até 10 kg por semana - 800 MZN</p>
-        <p>Pacote Mensal: até 40 kg por mês - 3.000 MZN</p>
-        <p>Descontos de Fidelidade: 5% após o terceiro serviço, 10% após o quinto serviço</p>
-    </div>
-
+</div>
 </section>
 
-<!-- Orçamento -->
+<!-- OrÃ§amento -->
 <section id="orcamento">
-    <h2>Orçamento</h2>
-    <form action="{{ route('orders.store') }}" method="POST">
-    @csrf
+    <h1>OrÃ§amento</h1>
 
+    <form id="orcamento-form" action="{{ route('orders.store') }}" method="POST">
+        @csrf
+
+        <label>Escolha os serviÃ§os:</label><br>
+
+        <!-- Checkboxes corrigidos -->
+        <label><input type="checkbox" name="servicos[]" value="lavagem_comum_de_roupas" data-preco="100"> Lavagem Comum de Roupas</label><br>
+        <label><input type="checkbox" name="servicos[]" value="lavagem_comum_de_roupas_e_secagem" data-preco="150"> Lavagem Comum de Roupas e Secagem</label><br>
+        <label><input type="checkbox" name="servicos[]" value="lavagem_delicada_de_roupas" data-preco="120"> Lavagem Delicada de Roupas</label><br>
+        <label><input type="checkbox" name="servicos[]" value="lavagem_delicada_de_roupas_e_secagem" data-preco="190"> Lavagem Delicada de Roupas e Secagem</label><br>
+        <label><input type="checkbox" name="servicos[]" value="lavagem_e_engomagem_de_uniformes_de_trabalho" data-preco="120">  Lavagem e Engomagem de Uniformes de Trabalho</label><br>
+        <label><input type="checkbox" name="servicos[]" value="lavagem_e_engomagem_de_uniformes_de_escolares" data-preco="80">  Lavagem e Engomagem de Uniformes Escolares</label><br>
+        <label><input type="checkbox" name="servicos[]" value="engomagem_de_roupas_comuns" data-preco="130"> Engomagem de Roupas Comuns</label><br>
+        <label><input type="checkbox" name="servicos[]" value="engomagem_de_roupas_delicadas" data-preco="200"> Engomagem de Roupas Delicadas</label><br>
+        <label><input type="checkbox" name="servicos[]" value="secagem_ao_ar-livre" data-preco="50"> Secagem ao Ar-livre</label><br>
+        <label><input type="checkbox" name="servicos[]" value="secagem_com_maquina_de_secar" data-preco="120"> Secagem com Maquina de Secar</label><br><br>
 
         <label>Quantidade (kg):</label>
-        <input type="number" id="quantidade" name="quantidade" value="1" min="1"><br><br>
-
-        <label>Escolha os serviços:</label><br>
-
-        <input type="checkbox" name="servicos[]" value="lavagem_comum" data-preco="100" id="lavagem_comum">
-        <label for="lavagem_comum">Lavagem de Roupas Comuns - 100 MZN/kg</label><br>
-
-        <input type="checkbox" name="servicos[]" value="lavagem_delicada" data-preco="150" id="lavagem_delicada">
-        <label for="lavagem_delicada">Lavagem de Roupas Delicadas - 150 MZN/kg</label><br>
-
-        <input type="checkbox" name="servicos[]" value="lavagem_pesada" data-preco="300" id="lavagem_pesada">
-        <label for="lavagem_pesada">Lavagem de Roupas Pesadas - 300 MZN/peça</label><br>
-
-        <input type="checkbox" name="servicos[]" value="engomagem" data-preco="50" id="engomagem">
-        <label for="engomagem">Engomagem - 50 MZN/kg</label><br>
-
-        <input type="checkbox" name="servicos[]" value="secagem" data-preco="20" id="secagem">
-        <label for="secagem">Secagem - 20 MZN/kg</label><br><br>
+        <input type="number" id="quantidade" name="quantidade" min="1" value="1"><br><br>
 
         <p>Total: <span id="total">0</span> MZN</p>
 
-        <button type="submit">Solicitar Orçamento</button>
+        <button type="submit">Solicitar OrÃ§amento</button>
     </form>
 </section>
 
 <!-- Contacto -->
 <section id="contacto">
-    <h2>Contacto</h2>
-    <p>Telefone: 850717520</p>
-    <p>Email: karinalaizajose560@gmail.com</p>
-    <p>Endereço: Rua General Vieira da Rocha - Pioneiros, Beira</p>
+    <h1>Contacto</h1>
+    
+    <p>
+        <i class="fab fa-whatsapp"></i>
+        <a href="https://wa.me/258850717520" target="_blank" style="text-decoration:none; color:#000;">
+            850717520
+        </a>
+    </p>
+    
+    <p>
+        <i class="fas fa-envelope"></i>
+        <a href="mailto:karinalaizajose560@gmail.com" style="text-decoration:none; color:#000;">
+            karinalaizajose560@gmail.com
+        </a>
+    </p>
+    
+    <p>
+        <i class="fas fa-map-marker-alt"></i>
+        Rua General Vieira da Rocha - Pioneiros, Beira
+    </p>
 </section>
 
-<!-- Script para cálculo do orçamento -->
+
+
+<!-- Script cÃ¡lculo -->
 <script>
 const quantidadeInput = document.getElementById('quantidade');
 const servicosInputs = document.querySelectorAll('input[name="servicos[]"]');
@@ -146,12 +203,10 @@ function atualizarTotal() {
     totalSpan.textContent = total * quantidade;
 }
 
-// Eventos
 quantidadeInput.addEventListener('input', atualizarTotal);
 servicosInputs.forEach(input => input.addEventListener('change', atualizarTotal));
 
 atualizarTotal();
 </script>
-
 
 @endsection

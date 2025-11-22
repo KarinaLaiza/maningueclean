@@ -13,11 +13,25 @@ class Order extends Model
         'user_id',
         'client_name',
         'address',
-        'service_type',
+        'services',
+        'quantity',
+        'total_price',
+        'estimated_minutes',
+        'status',
+        'pickup',
+        'delivery',
         'dry_type',
         'iron_type',
-        'estimated_time',
-        'total_price',
-        'status',
+        'admin_note'
     ];
+
+    protected $casts = [
+        'services' => 'array',
+        'pickup' => 'boolean',
+        'delivery' => 'boolean',
+    ];
+
+public function user(){
+        return $this->belongsTo(User::class);
+    }
 }
